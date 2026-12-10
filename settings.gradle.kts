@@ -13,7 +13,7 @@ dependencyResolutionManagement {
     versionCatalogs {
         create("libs") {
             version("bluemap", "5.30")
-            version("bluemap-api", "2.8.3")
+            version("bluemap-api", "2.8.4")
             version("junit", "6.1.3")
             version("testcontainers", "1.21.4")
             version("spotless", "8.10.2")
